@@ -30,9 +30,9 @@ transformation for each sensor with respect to its position in the
 robot's body frame, and then the robot's position with respect to the
 world frame.
 
-Here, X~o~^S^ is considered as the sensor readings and X~o~^B^ is
-assumed to be $\left\lbrack 0\ 0 \right\rbrack^{T}$ that is the sensor's
-position is at the centre of the robot's body. $\theta s^{B}$ is taken
+Here, X<sub>o</sub><sup>S</sup> is considered as the sensor readings and X<sub>o</sub><sup>B</sup> is
+assumed to be \[0 0]<sup>T</sup> that is the sensor's
+position is at the centre of the robot's body. θ<sub>s</sub><sup>B</sup> is taken
 as around 1 degree considering we have 360 sensors and 360 degrees.
 
 The function returns X and Y values of all 360 sensors representing the
